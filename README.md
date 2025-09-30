@@ -1,6 +1,6 @@
 # 📝 Task 07 – Ethical Implications of Decision Making  
 
-## 📌 Title & One-Line Purpose  
+##  Title & One-Line Purpose  
 **Turning LLM narratives into actionable, ethical, and reproducible decision reports for athletics and election contexts.**  
 
 ---
